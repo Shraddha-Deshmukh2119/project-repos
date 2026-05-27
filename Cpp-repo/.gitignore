@@ -1,0 +1,11 @@
+# Data files (not CMakeLists.txt)
+*.txt
+!CMakeLists.txt
+!**/CMakeLists.txt
+*.dat
+*.exe
+build/
+coverage.xml
+*.gcda
+*.gcno
+*.gcov
